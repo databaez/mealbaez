@@ -1,5 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // Initialize Lucide Icons
   if (typeof lucide !== "undefined") {
     lucide.createIcons();
   }
@@ -34,7 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const dots = document.querySelectorAll(".dots .dot");
 
   function updateTestimonials(index) {
-    // Show 3 cards at a time based on the current index window
     testimonialCards.forEach((card, i) => {
       const dataIndex = (index + i) % testimonialsData.length;
       const data = testimonialsData[dataIndex];
@@ -46,7 +44,6 @@ document.addEventListener("DOMContentLoaded", () => {
       `;
     });
 
-    // Update active dot indicator
     dots.forEach((dot, i) => {
       dot.classList.toggle("active", i === index);
     });
